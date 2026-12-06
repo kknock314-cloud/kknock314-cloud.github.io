@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kknock314_cloud.twa",
+        "sha256_cert_fingerprints": ["53:D5:07:81:72:94:9A:A5:4A:04:3B:9F:F8:5D:AF:F4:E5:A8:E6:80:61:84:D6:50:4E:98:D5:3E:20:AE:7B:E9"]
+      }
+    }]
