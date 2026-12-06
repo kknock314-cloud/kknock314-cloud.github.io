@@ -1,14 +1,8 @@
-[
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.kknock314_cloud.twa",
-      "sha256_cert_fingerprints": [
-        "43:F1:F4:31:AE:61:79:07:76:4C:89:51:22:0B:09:7A:63:B6:47:04:0B:75:3E:31:DD:71:EA:96:75:5D:81:7A"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kknock314_cloud.twa",
+        "sha256_cert_fingerprints": ["53:D5:07:81:72:94:9A:A5:4A:04:3B:9F:F8:5D:AF:F4:E5:A8:E6:80:61:84:D6:50:4E:98:D5:3E:20:AE:7B:E9"]
+      }
+    }]
